@@ -4,7 +4,7 @@ Two scripts that pull Google Calendar events to calculate work hours and pay by 
 
 ## Architecture
 
-<img src="https://i.imgur.com/tDQREpR.png" width="600" alt="Architecture diagram">
+<img src="https://i.imgur.com/tDQREpR.png" width="300" alt="Architecture diagram">
 
 *Both scripts authenticate against Google Calendar read-only via OAuth 2.0.
 `get_work_hours_gcal.py` classifies and aggregates locally using `config.json`
