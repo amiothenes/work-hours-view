@@ -2,6 +2,15 @@
 
 Two scripts that pull Google Calendar events to calculate work hours and pay by role, and to push shifts into Todoist as time-blocked tasks.
 
+## Architecture
+
+![Architecture diagram](https://i.imgur.com/tDQREpR.png)
+
+*Both scripts authenticate against Google Calendar read-only via OAuth 2.0.
+`get_work_hours_gcal.py` classifies and aggregates locally using `config.json`
+and prints a pay report to stdout. `cal_to_todoist.py` mirrors the same events
+as time-blocked tasks in Todoist.*
+
 ## How it works
 
 - `get_work_hours_gcal.py` prompts for a week number (single, biweek `18b`, or range `17-18`), fetches all timed events from that window, and classifies each by matching keywords in the event name against `config.json`
