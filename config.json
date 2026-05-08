@@ -1,0 +1,10 @@
+{
+  "classifications": [
+    { "keyword": "eng",    "role": "Engineer",      "rate": 42.50 },
+    { "keyword": "tech",   "role": "Technician",    "rate": 31.75 },
+    { "keyword": "coord",  "role": "Coordinator",   "rate": 27.00 },
+    { "keyword": "analyst","role": "Analyst",       "rate": 38.25 },
+    { "keyword": "admin",  "role": "Administrator", "rate": 24.50 }
+  ],
+  "default_keyword": "admin"
+}
